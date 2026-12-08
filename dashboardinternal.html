@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            #header{
+                background-color: rgb(17, 17, 78);
+                color: aliceblue;
+                padding: 10px;
+                font-size: 15px;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                    .abc{
+                    color: rgba(0, 204, 255, 0.87);
+                       }
+                       .ab{
+                        margin-left: 85%;
+                       }
+            }
+            #nav{
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                font-size: small; 
+                padding: 10px;
+                border: 1px;
+                background-color: aliceblue;
+                    .home{
+                        color: blue;
+                        padding: 10px;
+                    }
+                    #n{
+                      color: black; 
+                      padding: 10px;
+                    }
+            }
+            #content{
+                    .leftcontent{
+                        float: left;
+                        width:20%;
+                        height:550px;
+                        background-color:rgb(33, 33, 68);
+                        color: lightblue;
+                        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                        padding: 10px;
+                        font-weight:bold ;
+                    }
+                    .ul1{
+                       color: white;
+                       font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;font-size: small;
+                       margin-left: -20px;
+                       margin-top: 20px;
+                       list-style: none; 
+                    .li1{
+                        padding: 10px;
+                        background-color: blue;
+                    }
+                    .li2{
+                        padding: 10px;
+                    }
+                    }
+                    .rightcontent{
+                       float: left;
+                        width:78%;
+                        height: 570px;
+                        background-color:rgb(241, 237, 237);color: black;
+                        font-size: 15px;
+                        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                        }
+                        h1{
+                        padding-left: 20px;
+                        }
+                        p{ 
+                            color:rgb(0, 0, 0);padding-left: 10px;
+                           margin-left: 10px;
+                           color: gray;
+                    }
+                    #card{
+                        float:left;
+                        width:200px;
+                        height: 150px;
+                        background-color: aliceblue;
+                        color: black;
+                        margin: 20px;
+                        border-radius: 10px;
+                        h4{
+                       margin-left: 20px;
+                        }
+                        P{
+                        color: gray; 
+                        padding-left: 10px;
+                        margin-top: -10px;
+                    }
+                    }
+                    #about{
+                        width:700px;
+                        height:260px;
+                        background-color: aliceblue;
+                        color: black; 
+                        border-radius: 10px;
+                        margin: 20px; 
+                        margin-top: 200px;
+                    }
+                    h3{ 
+                    padding: 20px;
+                }
+                .p1{
+                    color: gray;
+                    padding: 20px;
+                    padding-top: 0px;
+                    margin-top: -20px;
+                }
+                ul{
+                    color: gray;
+                    margin-top: -20px;
+                    margin-left: 20px;
+                }
+                .p2{
+                    color: gray; 
+                   }
+            }
+            #footer{
+                background-color: rgb(22, 22, 49);
+                color: aliceblue;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                font-size: small;
+                padding:20px;
+            }
+            .span{
+                margin-left:58%; padding: 20px;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div>
+    <div id="header">
+        <b>My</b><span class="abc"><b>Site</b></span>
+        <span class="ab">Login SignUp</span>
+    </div>
+    <div id="nav">
+    <span class="home">Home</span>
+        <span id="n">Products</span> 
+        <span id="n"> Services</span>
+         <span id="n">Blog</span>
+          <span id="n">About</span>
+          <span id="n">Contact</span> 
+    <div id="content">
+         <div class="leftcontent">MENU
+              <ul class="ul1">
+            <li class="li1">&#127968;Dashboard</li>
+            <li class="li2"> &#128202;Analytics</li>
+            <li class="li2">&#128193;Projects</li>
+            <li class="li2">&#128101;Team</li>
+            <li class="li2">⚙️Settings</li>
+            <li class="li2">📄Documents</li>
+            <li class="li2">🔔Notifications</li>
+        </ul>
+         </div>
+        <div class="rightcontent">
+            <h1>Welcome to the Dashboard</h1>
+    <p >This is a sample layout with header,horizontal navigation,vertical sidebar menu,main conent,and footer.</p>
+    <div id="card">
+        <h4>Card one</h4>
+        <P style="color: gray; padding-left: 10px;margin-top: -10px;">Quick overview of key metrics and recent activity in your workspace.</P>
+    </div>
+    <div id="card">
+         <h4>Card Two</h4>
+        <p>Manage projects,track progress,and collaborate with your team.</p>
+    </div>
+    <div id="card">
+         <h4>Card Three
+        </h4>
+        <p>View reports,export data,and costomize your dashboard views.</p>
+    </div>
+    <div id="about">
+         <h3 style="padding: 20px;">About This Layout</h3>
+        <p class="p1">The page uses a classic admin/dashboard stucture</p>
+        <ul>
+            <li><b>Header</b>- logo and user actions</li>
+            <li><b>Horizontal navigation</b>-primary site links</li>
+            <li><b>Vertical menu</b>- secondary/section navigation</li>
+            <li><b>Main content</b>- flexible area for your page content</li>
+            <li><b>Footer</b>-copyright and secondary links</li>
+         </ul>
+         <p class="p2">This layout is fully responsive and collapse the sidebar on smaller screens.</p>
+    </div>
+        </div>
+    </div>
+     <div id="footer" style="background-color: rgb(22, 22, 49);color: aliceblue;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;font-size: small;padding:20px;"><span>2026 MySite.All rights reserved.</span>
+        <span class="span">Privacy
+            Terms
+            Help 
+            Contact
+        </span>
+         
+    </div>
+    </div>
+</body>
+</html>
